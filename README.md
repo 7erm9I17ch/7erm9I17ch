@@ -1,4 +1,4 @@
-![header](https://raw.githubusercontent.com/7erm9I17ch/7erm9I17ch/main/GitHub%20Hero%20Header%20PNG.png)
+![header](https://raw.githubusercontent.com/7erm9I17ch/7erm9I17ch/main/header.png)
 
 ---
 
