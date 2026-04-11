@@ -6,9 +6,9 @@ learning in public
 
 Business student exploring AI through practical projects, experiments, and hands-on work.
 
-I’m especially interested in how AI is shaping the future of software development, and in building a clearer understanding by working on real tools and workflows.
+Interested in how AI is shaping the future of software development, and building a clearer understanding by working on real tools and workflows.
 
-| current projects | learning now | direction |
+| building | learning | direction |
 |---|---|---|
 | FIM Bot | AI in real workflows | AI |
 | IDS Bot | software development fundamentals | practical tools |
