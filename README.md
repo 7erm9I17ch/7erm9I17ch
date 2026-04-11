@@ -1,4 +1,6 @@
-![header](https://raw.githubusercontent.com/7erm9I17ch/7erm9I17ch/main/Header.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/7erm9I17ch/7erm9I17ch/main/Header.png" width="100%" height="220">
+</p>
 
 ---
 
