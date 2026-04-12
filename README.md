@@ -8,6 +8,8 @@ Business student exploring AI through practical projects, experiments, and hands
 
 Interested in how AI is shaping the future of software development, and building a clearer understanding by working on real tools and workflows.
 
+<br>
+
 <table align="center">
   <tr>
     <th>building</th>
@@ -30,6 +32,8 @@ Interested in how AI is shaping the future of software development, and building
     <td>learning in public</td>
   </tr>
 </table>
+
+<br>
 
 ### right now
 
