@@ -8,11 +8,28 @@ Business student exploring AI through practical projects, experiments, and hands
 
 Interested in how AI is shaping the future of software development, and building a clearer understanding by working on real tools and workflows.
 
-| building | learning | direction |
-|---|---|---|
-| FIM Bot | AI in real workflows | AI |
-| IDS Bot | software development fundamentals | practical tools |
-| Audio Agent | automation and systems thinking | learning in public |
+<table align="center">
+  <tr>
+    <th>building</th>
+    <th>learning</th>
+    <th>direction</th>
+  </tr>
+  <tr>
+    <td>FIM Bot</td>
+    <td>how AI can support practical workflows</td>
+    <td>AI + practical tools</td>
+  </tr>
+  <tr>
+    <td>IDS Bot</td>
+    <td>software development fundamentals</td>
+    <td>systems thinking</td>
+  </tr>
+  <tr>
+    <td>Audio Agent</td>
+    <td>automation and workflow design</td>
+    <td>learning in public</td>
+  </tr>
+</table>
 
 ### right now
 
