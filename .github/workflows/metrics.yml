@@ -1,0 +1,24 @@
+name: Profile Metrics
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Retrieve public GitHub statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api users/7erm9I17ch \
+            --jq '{
+              username: .login,
+              repositories: .public_repos,
+              followers: .followers,
+              following: .following
+            }'
