@@ -1,42 +1,27 @@
-## building systems
+![An ASCII aurora over a forest lake](Aurora.gif)
 
-learning in public
+My background is in business. My curiosity led me into software development.
 
----
+Through AI-assisted development, I'm exploring what I can build, how complex systems work and what it takes to turn an idea into a working product.
 
-Business student exploring AI through practical projects, experiments, and hands-on work.
+## Current projects
 
-Interested in how AI is shaping the future of software development, and building a clearer understanding by working on real tools and workflows.
-
-<br>
-
-<table align="center">
-  <tr>
-    <th>building</th>
-    <th>learning</th>
-    <th>direction</th>
-  </tr>
-  <tr>
-    <td>FIM Bot</td>
-    <td>how AI can support practical workflows</td>
-    <td>AI + practical tools</td>
-  </tr>
-  <tr>
-    <td>IDS Bot</td>
-    <td>software development fundamentals</td>
-    <td>systems thinking</td>
-  </tr>
-  <tr>
-    <td>Audio Agent</td>
-    <td>automation and workflow design</td>
-    <td>learning in public</td>
-  </tr>
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="VoiceFirst.gif" alt="VoiceFirst" width="100%">
+<p>A local-first tool that turns recorded conversations into structured notes.</p>
+</td>
+<td width="34%" valign="top">
+<img src="Lead-Intelligence.gif" alt="Lead Intelligence" width="100%">
+<p>A system for finding and qualifying potential B2B customers using evidence from company research.</p>
+</td>
+<td width="33%" valign="top">
+<img src="Agentic-Software-Factory.gif" alt="Agentic Software Factory" width="100%">
+<p>An experimental workspace for testing how AI agents can help develop software under human oversight.</p>
+</td>
+</tr>
 </table>
 
-<br>
+![Development environment — Python, Bash, ORCA, OpenAI, Claude, Ollama, Docker, Git and GitHub](Environment.png)
 
-### right now
-
-- building small tools to learn by doing
-- using AI as part of the workflow
-- developing a clearer view of modern software and where it’s going
