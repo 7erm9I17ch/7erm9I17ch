@@ -2,6 +2,9 @@ name: Profile Metrics
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - development-dashboard
 
 permissions:
   contents: read
@@ -9,16 +12,30 @@ permissions:
 jobs:
   metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Retrieve public GitHub statistics
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate dashboard
         env:
           GH_TOKEN: ${{ github.token }}
+        run: python3 dashboard.py
+
+      - name: Validate SVG
         run: |
-          gh api users/7erm9I17ch \
-            --jq '{
-              username: .login,
-              repositories: .public_repos,
-              followers: .followers,
-              following: .following
-            }'
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("activity.svg").getroot()
+          assert root.tag == "{http://www.w3.org/2000/svg}svg"
+          print("Dashboard validation successful")
+          PY
+
+      - name: Upload dashboard preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-preview
+          path: activity.svg
+          retention-days: 7
+          if-no-files-found: error
