@@ -25,3 +25,5 @@ Through AI-assisted development, I'm exploring what I can build, how complex sys
 
 ![Development environment — Python, Bash, ORCA, OpenAI, Claude, Ollama, Docker, Git and GitHub](Environment.png)
 
+![Development Activity](activity.svg)
+
